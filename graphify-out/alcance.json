@@ -1,0 +1,17 @@
+{
+  "originales_catalogados": 39,
+  "temas": 27,
+  "resumenes_extraidos_completos": 27,
+  "nodos": 430,
+  "relaciones": 922,
+  "extraccion_semantica": "Resúmenes completos; originales catalogados y texto extraído disponible para verificación",
+  "limitaciones": [
+    "Dietas ABO: extracción parcial",
+    "Imágenes incrustadas: consultar original",
+    "Matrix viviente: texto aportado hasta 01:59:51; termina en mitad de frase, ocho ejes incompletos."
+  ],
+  "consultas_probadas": [
+    "Bruxismo autorregulación",
+    "SMART mercurio"
+  ]
+}

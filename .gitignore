@@ -1,0 +1,9 @@
+# Archivos temporales y cachés locales
+/tmp/
+/graphify-out/cache/
+/graphify-out/.graphify_python
+/graphify-out/.graphify_root
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

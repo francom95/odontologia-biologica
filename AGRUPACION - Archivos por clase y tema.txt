@@ -1,0 +1,117 @@
+AGRUPACIÓN DE ARCHIVOS POR CLASE O TEMA
+Actualización del 29 de noviembre de 2026
+
+38 archivos fuente clasificados en 26 temas de la colección.
+En esta actualización: 11 temas nuevos y SMART ampliado.
+
+00. Biotipología y encuadre neurovegetativo
+    - Biotipologia y encuadre neurovegetativo integradando transcripción y capturas del power point.docx
+
+01. Introducción a la toxicología. Clase uno
+    - CLASE 1 - INTRODUCCIÓN A LA TOXICOLOGÍA - 2026.pdf
+
+02. Mecanismos de toxicidad. Clase dos
+    - CLASE 2 - MECANISMOS DE TOXICIDAD.pdf
+
+03. Consulta del veinte de abril. Mecanismos de toxicidad
+    - CLASE DE CONSULTA 20_04 MECANISMOS DE TOXICIDAD.pdf
+    - Conceptos de exposoma y daño genético.pdf
+
+04. Doctor Grau. Microbiota, microbioma y probióticos
+    - Clase Dr Grau transcripta más IA.docx
+
+05. PRF y PRP en odontología regenerativa
+    - Clase_16_de_septiembre_PRF_PRP_corregida_con_capturas.docx
+
+06. Odontología integrativa. Clase del cinco de agosto
+    - Clase_5_de_agosto_odontologia_integrativa_corregida.docx
+
+07. Caries y remoción enzimaticomecánica
+    - Clase_9_de_septiembre_Caries_corregida_con_capturas (1).docx
+
+08. Doctor Augusto Cura. Nutrición aplicada a la odontología
+    - Clase_Dr_Cura_transcripcion_corregida_por_capitulos_con_capturas.docx
+
+09. Doctor García Jaramillo. Biología de los tejidos orales
+    - Clase_Dr_Garcia_Jaramillo_corregida_por_capitulos_con_capturas.docx
+
+10. Introducción a la toxicología. Parte dos
+    - INTRODUCCION A LA TOXICOLOGIA PARTE 2.pdf
+
+11. Medicina ortomolecular. Diapositivas y transcripción de microbiota
+    - Medicina_Ortomolecular_Transcripcion_COMPLETA_con_imagenes.docx
+
+12. Odontología integrativa. Repaso general de la clase
+    - Resumen_clase_odontologia_integrativa.docx
+
+13. Técnica SMART. Remoción de amalgamas y preparación del paciente
+    - Tecnica_SMART_transcripcion_corregida_con_capturas.docx
+    - Transcripción clase 28 septiembre Tecnica Smart.docx
+
+14. Doctor Thomas Levy. Vitamina C y su modelo clínico
+    - Vitamina_C_Dr_Thomas_Levy_traduccion_tecnica_por_capitulos.docx
+
+15. Eje hormonal. Menopausia y andropausia
+    - Apunte_Eje_Hormonal_Transcripcion_y_Fotos.pdf
+
+16. Bruxismo y autorregulación
+    - Bruxismo Gabriela Espindola.pdf
+    - Bruxismo_y_autorregulacion_transcripcion_corregida_con_diapositivas.docx
+
+17. Genotoxicidad. Salud humana y ambiental
+    - Clase Genotoxicidad - Salud humana y ambiental.pdf
+    - Genotoxicidad y Factores Ambientales.pdf
+
+18. CBCT. Diagnóstico por imágenes en odontología
+    - Clase_14_CBCT_transcripcion_corregida_con_capturas.docx
+
+19. Terapia neural y odontología neurofocal
+    - Clase_7_Terapia_neural_y_odontologia_neurofocal_corregida_con_imagenes.docx
+    - Odontologia_neurofocal_y_terapia_neural_Dra_Paula_Negri_transcripcion_corregida_con_imagenes.docx
+
+20. Dietas por grupo sanguíneo. Lectura comparada de A, B, AB y O
+    - DIETA TIPO A.pdf
+    - DIETA TIPO AB.pdf
+    - DIETA TIPO B.pdf
+    - _DIETA TIPO O.pdf
+
+21. Reacciones alimentarias. Alergia, intolerancia e histamina
+    - Presentacion Reacciones Alimentarias - Lic. María Cecilia Ponce.pdf
+
+22. Termografía aplicada a la odontología
+    - Guia_previa_Termografia_odontologia_biologica.pdf
+    - Guion_charla_Termografia_odontologia_biologica.pdf
+    - Material_de_apoyo_Termografia_odontologia_biologica.pdf
+    - Termografía aplicada al diagnóstico en odontología biológica.pptx
+
+23. Implantes cerámicos. Material, integración y seguimiento
+    - Implantes ceramicos.docx
+    - Implantes_ceramicos_transcripcion_corregida_con_imagenes.docx
+
+24. Microtrombos, microcirculación y enfermedad silenciosa
+    - MICROTROMBOS Y ENFERMEDAD SILENCIOSA.pdf
+
+25. Tratamientos de conducto. Lectura de un documento de posición
+    - posicion ante los tratamienttos de conductos.pdf
+
+DUPLICADO IDENTIFICADO
+Conceptos de exposoma y daño genético.pdf ya estaba cubierto por la consulta del 20/04. No se generó un resumen adicional.
+
+CRITERIOS DE INTEGRACIÓN
+Bruxismo: presentación y transcripción de la misma clase.
+Implantes cerámicos: transcripción original y versión corregida con imágenes.
+Termografía: presentación, guion de charla, guía previa y material de apoyo.
+Genotoxicidad: notas temáticas y propuestas de vigilancia de la misma actividad.
+Terapia neural: dos clases distintas de David Vinyes y Paula Negri, integradas por tema con atribución de aportes.
+Dietas por grupo sanguíneo: cuatro capítulos de un mismo modelo, resumidos de forma comparada.
+SMART: se integró el material anterior con la clase del 28 de septiembre. La versión previa se conservó en Versiones anteriores.
+
+OBSERVACIÓN DOCUMENTAL PREVIA
+El archivo de Medicina Ortomolecular combina diapositivas de ese tema y transcripción de microbiota. Su resumen conserva la distinción.
+
+ACTUALIZACIÓN: 30 de noviembre de 2026
+39 originales en 27 temas.
+26. Matriz viviente - Dra. Mariana Gómez
+    - Matrix viviente - Dra Mariana Gomez - Transcripcion original.txt
+    Transcripción ordenada derivada: 24 páginas. Resumen: 6 páginas.
+    Archivo recibido hasta 1:59:51; termina en mitad de frase. Ocho ejes y cierre incompletos.

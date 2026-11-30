@@ -1,0 +1,15 @@
+Graphify está instalado en este proyecto.
+
+Para estudiar, hacé tus preguntas en este chat. Las respuestas se basarán en las clases y se indicará la fuente cuando corresponda.
+
+Biblioteca de estudio: 27 textos agrupados por clase/tema que integran los 39 documentos originales y los resúmenes.
+Transcripciones: originales sin modificar.
+graphify-out/documentos.json: inventario y cobertura.
+graphify-out/graph.html: mapa navegable de conceptos, generado al finalizar la extracción.
+
+Limitaciones: los cuatro PDF de dietas ABO tienen codificación de texto defectuosa. Se incorporan con extracción parcial y resúmenes; para listas exactas hay que revisar el PDF original. Las capturas y otras imágenes incrustadas no están íntegramente transcritas. El grafo organiza el material; las respuestas deben comprobarse contra las fuentes.
+
+Alcance del mapa: conceptos extraídos de los 27 resúmenes, con 39 documentos originales catalogados y enlazados por clase. El texto extraído de los originales también está disponible para búsquedas y comprobación de respuestas.
+
+
+Actualización Matrix viviente: se incorporó la transcripción aportada hasta 1:59:51. El archivo termina en mitad de frase; no se completó contenido faltante. Se conserva original y versión ordenada con marcas de tiempo.
